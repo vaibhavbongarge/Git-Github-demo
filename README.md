@@ -1,2 +1,2 @@
-# demo
-this just a demo repo for learning
+# git & github demo
+This is just a demo repo for learning
